@@ -1,6 +1,6 @@
 cask "kandong" do
-  version "0.8.1"
-  sha256 "daa4bf1c76010e5ec5be7734a3796e5f54c541ad8153d10886dbc69743da765d"
+  version "0.8.2"
+  sha256 "5954079b8342038d7ec394439c489adfd33cac5545c6f75a10efe001542af422"
 
   url "https://github.com/Tien-Cheng/kandong/releases/download/v#{version}/Kandong-#{version}.zip"
   name "Kandong"
